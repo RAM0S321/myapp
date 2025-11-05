@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+body {
+  background-color: #1b1b1b;
+  color: #ffffff;
+  font-family: "Roboto", sans-serif;
+}
+
+/* boton deafult */
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.icon-btn:hover {
+  background: #2a2a2a;
+}
+
+.icon-btn:active {
+  transform: scale(0.95);
+}
+
+.icon-btn--ghost {
+  background: transparent;
+}
+
+.icon-btn--primary {
+  background: #2563eb;
+}
+
+.icon-btn--danger {
+  background: #b91c1c;
+}
+
+/* Botón de marca (Tareas) */
+
+.brand-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 36px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #fff;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease, color 0.2s ease;
+}
+
+.brand-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #90caf9;
+}
+
+.brand-btn:active {
+  transform: scale(0.98);
+}
+
+.brand-btn:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+.brand-text {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #1f1f1f;
+  border-bottom: 1px solid #2a2a2a;
+  padding: 8px 16px;
+  height: 56px;
+}
+
+.topbar-left,
+.topbar-center,
+.topbar-right {
+  display: flex;
+  align-items: center;
+}
+
+.topbar-center {
+  flex: 1;
+  justify-content: center;
+}
+
+.topbar-right {
+  gap: 8px; /* separa los botones */
+}
+
+/* topBar */
+.top-bar {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
